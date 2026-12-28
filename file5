@@ -3,6 +3,7 @@ this code file is for the feature branch file 4
 class lala{
     void print(){
         System.out .println("Hello lalaland");
+        System.out .println("Hello lalaland again");
     }
 
     public static void main (String []args){
