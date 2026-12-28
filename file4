@@ -3,6 +3,7 @@ this code file is for the feature branch file 4
 class hello{
     void print(){
         System.out .println("Hello EventSanp");
+        Sytem.out.println("Namaste All");
     }
 
     public static void main (String []args){
